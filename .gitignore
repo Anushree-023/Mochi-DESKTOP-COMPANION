@@ -1,0 +1,27 @@
+# Secrets
+.env
+.env.*
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Backups
+*_backup.py
+*_before_voice.py
+
+# Generated audio
+mochi_speech.mp3
+
+
+# Temporary animation files
+frames/
+green_removed/
+gemini_generated_video_212ab982.mp4
+
+# Extra root-level pose images
+/pose_*.png
