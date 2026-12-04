@@ -17,6 +17,13 @@ Mochi is a Python-based AI desktop companion designed to make everyday computer 
 With an animated character, AI-powered conversations, voice interaction and productivity assistance, Mochi brings a friendly companion directly to your desktop.
 
 The project combines artificial intelligence, speech technologies and character animation to create an interactive desktop experience.
+## 🖥️ Platform Compatibility
+
+**Mochi is currently designed for macOS only.**
+
+- Supported platform: macOS
+- Designed and developed on a MacBook Air (Apple Silicon)
+- Windows and Linux are not currently supported or tested.
 
 ## ✨ Features
 
@@ -47,7 +54,8 @@ The project combines artificial intelligence, speech technologies and character 
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Anushree-023/Mochi-DESKTOP-COMPANION.git
+cd Mochi-DESKTOP-COMPANION
 cd Mochi-AI
 
 ### 2. Install dependencies
